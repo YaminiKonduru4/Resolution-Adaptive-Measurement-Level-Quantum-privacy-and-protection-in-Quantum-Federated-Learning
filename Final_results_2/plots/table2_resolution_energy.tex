@@ -1,0 +1,21 @@
+\begin{table*}[ht]
+\centering
+\caption{Resolution distribution, energy savings, and diversity metrics (Round 15).}
+\label{tab:resolution_energy}
+\begin{tabular}{llcccccc}
+\toprule
+Dataset & Method & Res High % & Res Med % & Res Low % & Diversity & Energy Sav % & MI Bound \\
+\midrule
+PAMAP2 & FedAvg Baseline & 100.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.0000 $\pm$ 0.0000 & 0.00 $\pm$ 0.00 & 0.1000 $\pm$ 0.0000 \\
+ & DP-SGD & 100.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.0000 $\pm$ 0.0000 & 0.00 $\pm$ 0.00 & 0.1000 $\pm$ 0.0000 \\
+ & Static QDP & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 100.00 $\pm$ 0.00 & 0.0000 $\pm$ 0.0000 & 80.00 $\pm$ 0.00 & 0.1000 $\pm$ 0.0000 \\
+ & Adaptive Rule & 64.60 $\pm$ 0.41 & 14.74 $\pm$ 0.61 & 20.66 $\pm$ 1.01 & 0.0655 $\pm$ 0.0101 & 22.17 $\pm$ 2.21 & 0.1000 $\pm$ 0.0000 \\
+ & Adaptive RL-DP & 20.80 $\pm$ 0.38 & 20.75 $\pm$ 0.31 & 58.45 $\pm$ 0.40 & 0.2927 $\pm$ 0.0289 & 54.08 $\pm$ 0.62 & 0.1000 $\pm$ 0.0000 \\
+UCI-HAR & FedAvg Baseline & 100.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.0000 $\pm$ 0.0000 & 0.00 $\pm$ 0.00 & 0.1000 $\pm$ 0.0000 \\
+ & DP-SGD & 100.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.0000 $\pm$ 0.0000 & 0.00 $\pm$ 0.00 & 0.1000 $\pm$ 0.0000 \\
+ & Static QDP & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 100.00 $\pm$ 0.00 & 0.0000 $\pm$ 0.0000 & 80.00 $\pm$ 0.00 & 0.1000 $\pm$ 0.0000 \\
+ & Adaptive Rule & 67.65 $\pm$ 0.98 & 9.68 $\pm$ 0.30 & 22.67 $\pm$ 0.95 & 0.0169 $\pm$ 0.0128 & 22.06 $\pm$ 0.68 & 0.1000 $\pm$ 0.0000 \\
+ & Adaptive RL-DP & 20.35 $\pm$ 0.17 & 20.35 $\pm$ 0.09 & 59.30 $\pm$ 0.13 & 0.2208 $\pm$ 0.0040 & 55.59 $\pm$ 0.11 & 0.1000 $\pm$ 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table*}

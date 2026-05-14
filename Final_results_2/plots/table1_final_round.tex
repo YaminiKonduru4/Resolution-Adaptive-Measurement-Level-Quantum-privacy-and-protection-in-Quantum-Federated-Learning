@@ -1,0 +1,21 @@
+\begin{table*}[ht]
+\centering
+\caption{Final-round comparison across methods (mean $\pm$ std, 3 seeds).}
+\label{tab:final_round}
+\begin{tabular}{llccccc}
+\toprule
+Dataset & Method & Accuracy & Leakage & MIA Acc & Recon MSE & Cum $\varepsilon$ \\
+\midrule
+PAMAP2 & FedAvg Baseline & 0.7748 $\pm$ 0.0038 & 0.1686 $\pm$ 0.0026 & 0.9283 $\pm$ 0.0064 & 0.1318 $\pm$ 0.0002 & 1.9335 $\pm$ 0.0000 \\
+ & DP-SGD & 0.6921 $\pm$ 0.0578 & 0.0410 $\pm$ 0.0116 & 0.9949 $\pm$ 0.0045 & 0.1391 $\pm$ 0.0044 & 1.9335 $\pm$ 0.0000 \\
+ & Static QDP & 0.7748 $\pm$ 0.0038 & 0.1000 $\pm$ 0.0000 & 0.6020 $\pm$ 0.0208 & 2.0851 $\pm$ 0.1523 & 1.9335 $\pm$ 0.0000 \\
+ & Adaptive Rule & 0.7748 $\pm$ 0.0038 & 0.1120 $\pm$ 0.0054 & 0.6046 $\pm$ 0.0212 & 2.0833 $\pm$ 0.1533 & 1.9335 $\pm$ 0.0000 \\
+ & Adaptive RL-DP & 0.7799 $\pm$ 0.0022 & 0.1860 $\pm$ 0.0010 & 0.6127 $\pm$ 0.0126 & 2.0755 $\pm$ 0.1962 & 1.9335 $\pm$ 0.0000 \\
+UCI-HAR & FedAvg Baseline & 0.8251 $\pm$ 0.0071 & 0.2015 $\pm$ 0.0158 & 0.8289 $\pm$ 0.0126 & 0.1447 $\pm$ 0.0031 & 1.9335 $\pm$ 0.0000 \\
+ & DP-SGD & 0.6959 $\pm$ 0.0109 & 0.0375 $\pm$ 0.0149 & 0.9939 $\pm$ 0.0048 & 0.1443 $\pm$ 0.0112 & 1.9335 $\pm$ 0.0000 \\
+ & Static QDP & 0.8217 $\pm$ 0.0105 & 0.1000 $\pm$ 0.0000 & 0.5342 $\pm$ 0.0123 & 3.3123 $\pm$ 0.0271 & 1.9335 $\pm$ 0.0000 \\
+ & Adaptive Rule & 0.8217 $\pm$ 0.0105 & 0.1430 $\pm$ 0.0035 & 0.5341 $\pm$ 0.0125 & 3.3125 $\pm$ 0.0272 & 1.9335 $\pm$ 0.0000 \\
+ & Adaptive RL-DP & 0.8168 $\pm$ 0.0126 & 0.1892 $\pm$ 0.0004 & 0.5345 $\pm$ 0.0141 & 3.3123 $\pm$ 0.0271 & 1.9335 $\pm$ 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table*}
